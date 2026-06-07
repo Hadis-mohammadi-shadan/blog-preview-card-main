@@ -6,7 +6,7 @@ A frontend project built with HTML & CSS, based on a challenge from [Frontend Me
 
 
 
-![Blog Preview Card](./design/preview.jpg)
+![Blog Preview Card](./design/active-states.jpg)
 
 
 
